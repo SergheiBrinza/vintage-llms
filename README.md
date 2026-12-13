@@ -9,6 +9,8 @@ All 25 models load and answer through five loader adapters, with 0 disabled.
 
 ---
 
+*Source code is kept private and is available on request.*
+
 ### The pieces
 
 **One API for different checkpoints.** `GET /v1/models` and `POST /v1/chat/completions` over standard Hugging Face folders, locally converted checkpoints, a nanochat checkpoint, ChronoGPT and a Baichuan-based model.
